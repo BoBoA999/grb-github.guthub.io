@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>十三世轮回 - 千年情缘</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Microsoft YaHei', '微软雅黑', Arial, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            color: #333;
+            line-height: 1.8;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        .header {
+            text-align: center;
+            margin-bottom: 50px;
+            color: white;
+        }
+
+        .header h1 {
+            font-size: 3rem;
+            margin-bottom: 20px;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+            background: linear-gradient(45deg, #ffd700, #ff6b6b);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .header p {
+            font-size: 1.2rem;
+            opacity: 0.9;
+        }
+
+        .story-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 30px;
+            margin-bottom: 50px;
+        }
+
+        .story-card {
+            background: rgba(255, 255, 255, 0.95);
+            border-radius: 20px;
+            padding: 30px;
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
+            transition: all 0.3s ease;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .story-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 4px;
+            background: linear-gradient(90deg, #ff6b6b, #4ecdc4, #45b7d1, #96ceb4);
+        }
+
+        .story-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 25px 50px rgba(0, 0, 0, 0.15);
+        }
+
+        .story-title {
+            font-size: 1.4rem;
+            font-weight: bold;
+            color: #2c3e50;
+            margin-bottom: 15px;
+            display: flex;
+            align-items: center;
+        }
+
+        .story-number {
+            background: linear-gradient(45deg, #ff6b6b, #4ecdc4);
+            color: white;
+            width: 30px;
+            height: 30px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-right: 15px;
+            font-weight: bold;
+        }
+
+        .story-content {
+            color: #555;
+            font-size: 1rem;
+            text-align: justify;
+            line-height: 1.8;
+        }
+
+        .story-content::first-letter {
+            font-size: 2rem;
+            font-weight: bold;
+            color: #ff6b6b;
+            float: left;
+            line-height: 1;
+            margin-right: 8px;
+            margin-top: 4px;
+        }
+
+        .footer {
+            text-align: center;
+            color: white;
+            margin-top: 50px;
+            padding: 30px;
+            background: rgba(0, 0, 0, 0.1);
+            border-radius: 20px;
+        }
+
+        .footer p {
+            font-size: 1.1rem;
+            opacity: 0.9;
+        }
+
+        .floating-hearts {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            z-index: -1;
+        }
+
+        .heart {
+            position: absolute;
+            color: rgba(255, 107, 107, 0.1);
+            font-size: 20px;
+            animation: float 6s ease-in-out infinite;
+        }
+
+        @keyframes float {
+
+            0%,
+            100% {
+                transform: translateY(0px) rotate(0deg);
+                opacity: 0;
+            }
+
+            50% {
+                transform: translateY(-100px) rotate(180deg);
+                opacity: 1;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .header h1 {
+                font-size: 2rem;
+            }
+
+            .story-grid {
+                grid-template-columns: 1fr;
+                gap: 20px;
+            }
+
+            .story-card {
+                padding: 20px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="floating-hearts">
+        <div class="heart" style="left: 10%; animation-delay: 0s;">♥</div>
+        <div class="heart" style="left: 20%; animation-delay: 1s;">♥</div>
+        <div class="heart" style="left: 30%; animation-delay: 2s;">♥</div>
+        <div class="heart" style="left: 40%; animation-delay: 3s;">♥</div>
+        <div class="heart" style="left: 50%; animation-delay: 4s;">♥</div>
+        <div class="heart" style="left: 60%; animation-delay: 5s;">♥</div>
+        <div class="heart" style="left: 70%; animation-delay: 0.5s;">♥</div>
+        <div class="heart" style="left: 80%; animation-delay: 1.5s;">♥</div>
+        <div class="heart" style="left: 90%; animation-delay: 2.5s;">♥</div>
+    </div>
+
+    <div class="container">
+        <div class="header">
+            <h1>十三世轮回</h1>
+            <p>千年情缘，生生世世的追寻与错过</p>
+        </div>
+
+        <div class="story-grid">
+            <div class="story-card">
+                <div class="story-title">
+                    <div class="story-number">1</div>
+                    一世・长安公主
+                </div>
+                <div class="story-content">
+                    我是镇守边关的将军，凯旋那日金甲映得长安街亮如白昼。她凭栏相望时，我恰好抬眼与她对视，指尖刚要抬起致意，受惊的战马突然扬蹄嘶鸣，她惊惶后退竟摔下阁楼。三月后我寻去，只知她伤愈后被强塞进和亲队伍，远嫁西域前，曾托人送我一支她亲手绣的并蒂莲，针脚里全是未说出口的话。
+                </div>
+            </div>
+
+            <div class="story-card">
+                <div class="story-title">
+                    <div class="story-number">2</div>
+                    二世・江南绣娘
+                </div>
+                <div class="story-content">
+                    我卸去官袍扮作书生，撑着油纸伞在苏州巷口寻她。她正低头绣鸳鸯，我轻声唤她名字，她抬头时，巷尾突然涌来一群看"美公子"的百姓，推搡间有人撞倒了她的绣架。混乱中，两个蒙面人趁乱将她掳走，我追出三里地，只捡到她遗落的半块绣着锦鲤的丝帕，后来才知她被卖去南洋做了富商妾室。
+                </div>
+            </div>
+
+            <div class="story-card">
+                <div class="story-title">
+                    <div class="story-number">3</div>
+                    三世・草原牧羊女
+                </div>
+                <div class="story-content">
+                    我骑"二弟"——那匹比寻常战马壮三倍的黑鬃马，去草原找她。她正弯腰拾羊毛，"二弟"突然打了个响鼻，震得草叶纷飞。她抬头见这"巨兽"，吓得丢掉羊毛筐就往深山跑，我勒紧缰绳追了半里，却见她躲进猎人的山洞，从里面用石头抵住洞口，只留我和"二弟"在洞外，听着她压抑的哭声。
+                </div>
+            </div>
+
+            <div class="story-card">
+                <div class="story-title">
+                    <div class="story-number">4</div>
+                    四世・敦煌画工
+                </div>
+                <div class="story-content">
+                    我在莫高窟为她画飞天像，她总坐在一旁递颜料，偶尔趁我不注意，偷偷在飞天裙摆上加几笔小花。那日校尉突然来传旨，要我即刻随队去张掖修佛窟。我来不及与她告别，只在画案上留了张字条："三日后归，等我。"可我逾期未回，她在窟外苦等三月，见不到我，便跟着去波斯的商队走了，临走前把那幅未完成的飞天像，用黄沙埋在了窟前的老榆树下。
+                </div>
+            </div>
+
+            <div class="story-card">
+                <div class="story-title">
+                    <div class="story-number">5</div>
+                    五世・大宋歌姬
+                </div>
+                <div class="story-content">
+                    我常去瓦舍听她唱《雨霖铃》，每次都坐第一排，她唱到"杨柳岸晓风残月"时，总会悄悄看我一眼。那日王爷也来听曲，见她对我含笑，误以为我们有情，散场后便派家丁将她掳走送入宫中。我揣着匕首闯宫，却被侍卫按在殿外，只听见她在宫内哭喊我的名字，最后我被流放岭南，路过她曾唱曲的瓦舍，只剩满院落叶。
+                </div>
+            </div>
+
+            <div class="story-card">
+                <div class="story-title">
+                    <div class="story-number">6</div>
+                    六世・元朝气丐
+                </div>
+                <div class="story-content">
+                    寒冬腊月，我见她裹着破麻袋在街角发抖，便把身上唯一完好的棉衣脱给她。她接过棉衣时，抬头见我虽衣衫破旧，却生得俊朗，突然后退一步："你这般模样，怎会给我棉衣？定是骗子！"恰好一支商队路过，她不等我解释，就抓住商队的马绳恳求同行，我追着商队跑了两里，最后在风雪中，只看见她缩在商队的马车里，再没回头。
+                </div>
+            </div>
+
+            <div class="story-card">
+                <div class="story-title">
+                    <div class="story-number">7</div>
+                    七世・明代医女
+                </div>
+                <div class="story-content">
+                    我染了时疫，高烧中跌跌撞撞找到她的医馆。她喂我喝药时，指尖触到我滚烫的额头，微微顿了一下。我清醒后想谢她，她却只递来一封封："君颜过艳，恐招祸事，我已决定举家迁走。"我拆开信，里面还夹着一包预防时疫的草药，可等我追到城门口，她的马车早已消失在尘土里，只留下药香在风中飘。
+                </div>
+            </div>
+
+            <div class="story-card">
+                <div class="story-title">
+                    <div class="story-number">8</div>
+                    八世・清代宫女
+                </div>
+                <div class="story-content">
+                    我是御前侍卫，常趁深夜在御花园的柳树下与她相会。她会偷偷给我带宫里的点心，我则给她讲宫外的趣事。那日我们正说着话，太后的仪仗突然过来，她慌得躲进假山后，却还是被发现。太后以"宫规森严"为由，将她发配宁古塔。我连夜骑马去追，走到长白山脚下时，突遇雪崩，等我从雪堆里爬出来，只能看见远处押送队伍的影子，渐渐被大雪吞没。
+                </div>
+            </div>
+
+            <div class="story-card">
+                <div class="story-title">
+                    <div class="story-number">9</div>
+                    九世・民国学生
+                </div>
+                <div class="story-content">
+                    我在校园里演讲，讲家国大义时，瞥见台下的她正睁着亮晶晶的眼睛看我。演讲结束后，她红着脸递来一封情书，我们很快便在一起了。可暗恋她的学长嫉妒不已，谎称国外有免费留学名额，骗她填了申请表。等她拿着机票来找我时，我才知真相，可飞机已经起飞，她这一去，终生未归，只在多年后寄来一张照片，照片里的她，身边站着陌生的男人。
+                </div>
+            </div>
+
+            <div class="story-card">
+                <div class="story-title">
+                    <div class="story-number">10</div>
+                    十世・抗战护士
+                </div>
+                <div class="story-content">
+                    我在战场上中弹，被抬进她所在的医疗队。她每天给我换药，轻声安慰我"会好起来的"。可没过多久，日军贴出通缉令，我的名字赫然在列。那晚她背着医药箱来找我，眼眶通红："日军要来搜队了，我得跟医疗队转移。"她塞给我一块刻着"平安"的木牌，转身就跑，我追出门，只看见医疗队的马车在夜色中疾驰，从此再也没见过她。
+                </div>
+            </div>
+
+            <div class="story-card">
+                <div class="story-title">
+                    <div class="story-number">11</div>
+                    十一世・解放后教师
+                </div>
+                <div class="story-content">
+                    我是下乡知青，她是村里的小学教师。我们在田埂上牵手，在煤油灯下拉家常，约定等我返城就娶她。可返城政策下来时，我却被家里催着立刻回去。我走的那天，她站在村口的老槐树下，手里攥着我给她买的钢笔，没哭也没说话。后来我托人打听，才知我走后，村民说她"跟知青不清不楚"，她受不了闲话，嫁给了邻村的铁匠。
+                </div>
+            </div>
+
+            <div class="story-card">
+                <div class="story-title">
+                    <div class="story-number">12</div>
+                    十二世・90年代歌手
+                </div>
+                <div class="story-content">
+                    我是她的歌迷，每场演唱会都去。那日我买了她最爱的白玫瑰，想去后台送她。可刚到后台门口，就被一群粉丝围堵，有人推搡着撞翻了我手里的花束。她听见动静，从门缝里看了我一眼，却被经纪人拉着从侧门溜走。后来她再也没开过演唱会，退出了歌坛，我在电视上看到她的采访，她说"累了，想过普通人的生活"，可我知道，那天她看我的眼神里，满是遗憾。
+                </div>
+            </div>
+
+            <div class="story-card">
+                <div class="story-title">
+                    <div class="story-number">13</div>
+                    十三世・00后程序员
+                </div>
+                <div class="story-content">
+                    我们在线上组队打游戏，她总说"你声音这么好听，长得肯定不怎么样"。线下见面时，我刚走到咖啡店门口，就看见她睁大眼睛盯着我。她愣了半天，突然说："你这颜值，肯定是照骗！"不等我解释，她就拿起包跑了，当晚我发现微信被拉黑，游戏好友也被删除，只剩下聊天记录里，她曾说过的"等见面了，我请你喝奶茶"。
+                </div>
+            </div>
+        </div>
+
+        <div class="footer">
+            <p>千年轮回，十三世追寻，只为那一瞬间的相遇</p>
+            <p>愿来生，我们不再错过</p>
+        </div>
+    </div>
+</body>
+
+</html>
